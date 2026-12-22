@@ -1,0 +1,15 @@
+<form>
+  <p><label for="course">Course:</label>
+    <select id="course">
+      <option>CSE</option>
+      <option selected>ECE</option>
+      <option>ME</option>
+    </select>
+  </p>
+  <p><label for="feedback">Feedback:</label><br>
+    <textarea id="feedback" rows="4" cols="35" placeholder="Write here..."></textarea>
+  </p>
+  <button type="submit">Submit</button>
+  <button type="reset">Reset</button>
+  <button type="button" onclick="alert('Hello')">Click Me</button>
+</form>
