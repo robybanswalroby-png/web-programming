@@ -1,0 +1,11 @@
+<a href="#main">Skip to main content</a>
+<nav aria-label="Main menu">
+  <a href="#">Home</a>
+  <a href="#">Help</a>
+</nav>
+<main id="main">
+  <h1>Accessible Page</h1>
+  <img src="banner.jpg" alt="College banner" width="220">
+  <button aria-label="Close">X</button>
+  <p><label for="search">Search:</label> <input type="search" id="search"></p>
+</main>
